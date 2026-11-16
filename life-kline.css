@@ -1,0 +1,47 @@
+.life-kline-card{margin:0 0 20px;padding:22px 24px;overflow:hidden}
+.life-kline-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.life-kline-heading .kicker{font-size:.67rem;letter-spacing:.12em;color:var(--accent);font-weight:650;margin-bottom:4px}
+.life-kline-heading h2{font-size:1.12rem}
+.life-kline-heading .helper{font-size:.74rem;color:var(--muted);margin-top:4px}
+.life-kline-latest{text-align:right;white-space:nowrap;min-width:110px}
+.life-kline-latest small,.life-kline-latest span{display:block;color:var(--muted);font-size:.68rem}
+.life-kline-latest strong{display:block;font:650 1.65rem var(--font-heading);line-height:1.35}
+.life-kline-latest strong.up{color:#ef5350}.life-kline-latest strong.down{color:#26a69a}
+.life-kline-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0 8px}
+.life-kline-ranges{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}
+.life-kline-ranges button{background:transparent;color:var(--muted);font-size:.68rem;padding:4px 10px;border-radius:7px}
+.life-kline-ranges button.active{background:var(--surface);color:var(--text);box-shadow:0 1px 5px #00000010}
+.life-kline-legend{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:.65rem}
+.life-kline-legend i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-left:6px}
+.life-kline-legend .up{background:#ef5350}.life-kline-legend .down{background:#26a69a}
+.life-kline-legend .close{width:14px;height:2px;border-radius:0;background:#b58b25}
+.life-kline-chart{width:100%;min-height:270px;overflow-x:auto;overflow-y:hidden;border:1px solid var(--line);border-radius:12px;background:#fbfaf7}
+.life-kline-chart svg{display:block;width:auto;min-width:100%;height:270px;stroke:none;fill:none}
+.life-kline-chart .grid{stroke:#ddd8ce;stroke-width:1}
+.life-kline-chart .vertical-grid{stroke:#ebe7df;stroke-width:1;pointer-events:none}
+.life-kline-chart .volume-divider{stroke:#d3cdc2;stroke-width:1}
+.life-kline-chart .axis-label{fill:#7e8794;font:10px Arial,sans-serif}
+.life-kline-chart .price-guide{stroke:#b58b25;stroke-width:1;stroke-dasharray:3 4;opacity:.7}
+.life-kline-chart .price-label{fill:#94701c;font:600 10px Arial,sans-serif}
+.life-kline-chart .close-line{fill:none;stroke:#b58b25;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;opacity:.9;pointer-events:none}
+.life-kline-chart .wick{stroke-width:1.35;stroke-linecap:square}
+.life-kline-chart .body{stroke-width:1}
+.life-kline-chart .up{fill:#ef5350;stroke:#ef5350}
+.life-kline-chart .down{fill:#26a69a;stroke:#26a69a}
+.life-kline-chart .flat{fill:#a8b0bd;stroke:#a8b0bd}
+.life-kline-chart .selected .body{stroke-width:1;filter:drop-shadow(0 0 2px #b58b25)}
+.life-kline-chart .volume{opacity:.5;stroke:none}
+.life-kline-chart .candle-hit{fill:transparent;stroke:none!important;cursor:pointer;pointer-events:all}
+.life-kline-chart .zero{stroke:#b8a165;stroke-dasharray:4 4;opacity:.7}
+.life-kline-status{font-size:.7rem;color:var(--muted);margin-top:10px}
+.life-kline-detail{margin-top:18px;padding-top:17px;border-top:1px solid var(--line)}
+.life-kline-detail-head{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.life-kline-detail-head strong{font-size:.92rem}
+.life-kline-detail-head span{font-size:.73rem;color:var(--soft-text)}
+.life-kline-detail p{font-size:.7rem;color:var(--muted);margin-top:6px}
+.life-kline-breakdown{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:8px;margin-top:13px}
+.life-kline-breakdown article{padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2)}
+.life-kline-breakdown article strong{display:flex;justify-content:space-between;gap:8px;font-size:.7rem;font-weight:550}
+.life-kline-breakdown article small{display:block;color:var(--muted);font-size:.63rem;line-height:1.55;margin-top:4px;overflow-wrap:anywhere}
+.life-kline-breakdown .positive b{color:#26896d}.life-kline-breakdown .negative b{color:#cf6073}
+@media(max-width:680px){.life-kline-card{padding:18px}.life-kline-heading{gap:10px}.life-kline-heading .helper{max-width:230px}.life-kline-latest strong{font-size:1.3rem}.life-kline-legend{width:100%;justify-content:flex-start}}

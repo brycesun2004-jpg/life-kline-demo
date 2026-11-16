@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人生 K 线 · 独立演示</title>
+  <meta name="description" content="把每天的行动与复盘画成可追溯的人生 K 线。">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="life-kline.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="intro">
+      <div class="eyebrow">PERSONAL WORKBENCH · DEMO</div>
+      <h1>人生 K 线</h1>
+      <p>用每天的行动、休息和复盘生成一根蜡烛。点选日期，可以看到分数从何而来。</p>
+      <div class="notice">本页只使用虚构演示数据，不包含个人记录，也不将数据上传到服务器。</div>
+    </header>
+
+    <section class="life-kline-card" aria-labelledby="chart-title">
+      <div class="life-kline-heading">
+        <div>
+          <div class="kicker">DAILY MOMENTUM</div>
+          <h2 id="chart-title">行动趋势</h2>
+          <p class="helper">红涨绿跌；下方量柱表示专注、运动与创作的投入强度。</p>
+        </div>
+        <div class="life-kline-latest">
+          <small>最新日净变化</small>
+          <strong id="life-kline-delta">—</strong>
+          <span id="life-kline-close">等待记录</span>
+        </div>
+      </div>
+      <div class="life-kline-toolbar">
+        <div class="life-kline-ranges" aria-label="图表范围">
+          <button type="button" data-kline-range="7">近 7 天</button>
+          <button type="button" data-kline-range="30" class="active">近 30 天</button>
+          <button type="button" data-kline-range="all">全部</button>
+        </div>
+        <div class="life-kline-legend"><i class="up"></i> 上升 <i class="down"></i> 下降 <i class="close"></i> 收盘趋势</div>
+      </div>
+      <div id="life-kline-chart" class="life-kline-chart" role="img" aria-label="人生 K 线图"></div>
+      <p id="life-kline-status" class="life-kline-status"></p>
+      <div id="life-kline-detail" class="life-kline-detail" hidden></div>
+    </section>
+
+    <section class="explain">
+      <h2>图表怎样计算</h2>
+      <p>每日净变化 = 有依据的正向贡献 − 负向扣分 + 突破奖励 − 崩盘惩罚。开盘是上一条记录的收盘，收盘是开盘加当日净变化；上下影线只表示有依据的日内峰谷。投入强度是专注小时数 + 0.5 × 运动小时数 + 0.5 × 创作小时数。</p>
+      <p>这是一份从个人工作台抽出的前端演示。真实工作台会读取本机 Markdown 记录并核验来源；这个公开页面展示交互与计算思路，使用虚构数据。</p>
+    </section>
+  </main>
+  <script src="demo-data.js"></script>
+  <script src="life-kline.js"></script>
+</body>
+</html>
