@@ -11,18 +11,16 @@
 <body>
   <main class="shell">
     <header class="intro">
-      <div class="eyebrow">PERSONAL WORKBENCH · DEMO</div>
       <h1>人生 K 线</h1>
-      <p>用每天的行动、休息和复盘生成一根蜡烛。点选日期，可以看到分数从何而来。</p>
-      <div class="notice">本页只使用虚构演示数据，不包含个人记录，也不将数据上传到服务器。</div>
+      <p>把每日行动与复盘画成趋势。点选蜡烛，查看当天的加扣分和记录依据。</p>
+      <div class="notice">虚构演示数据</div>
     </header>
 
     <section class="life-kline-card" aria-labelledby="chart-title">
       <div class="life-kline-heading">
         <div>
-          <div class="kicker">DAILY MOMENTUM</div>
           <h2 id="chart-title">行动趋势</h2>
-          <p class="helper">红涨绿跌；下方量柱表示专注、运动与创作的投入强度。</p>
+          <p class="helper">下方量柱表示专注、运动与创作的投入强度。</p>
         </div>
         <div class="life-kline-latest">
           <small>最新日净变化</small>
@@ -32,15 +30,22 @@
       </div>
       <div class="life-kline-toolbar">
         <div class="life-kline-ranges" aria-label="图表范围">
-          <button type="button" data-kline-range="7">近 7 天</button>
-          <button type="button" data-kline-range="30" class="active">近 30 天</button>
-          <button type="button" data-kline-range="all">全部</button>
+          <button type="button" data-kline-range="7" aria-pressed="false">最近 7 天</button>
+          <button type="button" data-kline-range="30" class="active" aria-pressed="true">最近 30 天</button>
+          <button type="button" data-kline-range="all" aria-pressed="false">全部</button>
         </div>
         <div class="life-kline-legend"><i class="up"></i> 上升 <i class="down"></i> 下降 <i class="close"></i> 收盘趋势</div>
       </div>
-      <div id="life-kline-chart" class="life-kline-chart" role="img" aria-label="人生 K 线图"></div>
+      <div id="life-kline-chart" class="life-kline-chart" role="group" aria-label="人生 K 线图"></div>
       <p id="life-kline-status" class="life-kline-status"></p>
-      <div id="life-kline-detail" class="life-kline-detail" hidden></div>
+      <div class="detail-toolbar">
+        <h3>当日复盘</h3>
+        <div class="day-navigation" aria-label="切换日期">
+          <button type="button" id="previous-day" aria-controls="life-kline-detail">前一天</button>
+          <button type="button" id="next-day" aria-controls="life-kline-detail">后一天</button>
+        </div>
+      </div>
+      <div id="life-kline-detail" class="life-kline-detail" aria-live="polite" hidden></div>
     </section>
 
     <section class="explain">

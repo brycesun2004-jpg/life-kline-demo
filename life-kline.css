@@ -44,4 +44,11 @@
 .life-kline-breakdown article strong{display:flex;justify-content:space-between;gap:8px;font-size:.7rem;font-weight:550}
 .life-kline-breakdown article small{display:block;color:var(--muted);font-size:.63rem;line-height:1.55;margin-top:4px;overflow-wrap:anywhere}
 .life-kline-breakdown .positive b{color:#26896d}.life-kline-breakdown .negative b{color:#cf6073}
+.detail-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}
+.detail-toolbar h3{font-size:1rem;margin:0}
+.day-navigation{display:flex;gap:7px}
+.day-navigation button{background:var(--surface-2);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:6px 10px;font-size:.8rem}
+.day-navigation button:disabled{opacity:.45;cursor:default}
+.life-kline-detail{margin-top:0;padding-top:8px;border-top:0}
+.life-kline-chart .candle-hit:focus-visible{outline:0;stroke:#575019!important;stroke-width:2}
 @media(max-width:680px){.life-kline-card{padding:18px}.life-kline-heading{gap:10px}.life-kline-heading .helper{max-width:230px}.life-kline-latest strong{font-size:1.3rem}.life-kline-legend{width:100%;justify-content:flex-start}}
